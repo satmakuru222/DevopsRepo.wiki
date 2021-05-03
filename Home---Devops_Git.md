@@ -26,4 +26,6 @@ Environment Setup
 Local: git init, git touch, git status, git add, git commit, and git rm
 # Remote Git Commands
 Remote: git remote, git pull, and git push
+# Local Git Command Examples:
+If you want to get the copy of the remote repository( Files in Git) to your local
 
